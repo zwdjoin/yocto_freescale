@@ -1,0 +1,4 @@
+SANITY_VERSION 1
+TMPDIR /opt/myir/fsl-community-bsp/build/tmp
+SSTATE_DIR /opt/myir/fsl-community-bsp/build/sstate-cache
+NATIVELSBSTRING ubuntu-18.04
